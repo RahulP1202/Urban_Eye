@@ -1,0 +1,26 @@
+Dataset Split Summary
+====================
+
+Split ratios: Train=70%, Validation=15%, Test=15%
+Random seed: 42
+Total images processed: 3000
+Total images copied: 3000
+
+TRAIN:
+  low: 454 files
+  medium: 461 files
+  high: 464 files
+  Total: 1379 files
+
+VAL:
+  low: 139 files
+  medium: 141 files
+  high: 140 files
+  Total: 420 files
+
+TEST:
+  low: 139 files
+  medium: 140 files
+  high: 142 files
+  Total: 421 files
+

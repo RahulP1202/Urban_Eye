@@ -1,0 +1,18 @@
+{
+  "model_name": "road_severity_mobilenetv2",
+  "training_date": "2025-09-27T20:44:17.561794",
+  "epochs_trained": 10,
+  "final_train_accuracy": 0.7363834381103516,
+  "final_val_accuracy": 0.7595238089561462,
+  "best_val_accuracy": 0.7595238089561462,
+  "class_names": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "class_indices": {
+    "high": 0,
+    "low": 1,
+    "medium": 2
+  }
+}
